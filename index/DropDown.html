@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dropdown</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #CCFF90;
+            font-family: fantasy;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .dropdown{ 
+            position: relative;
+           
+        }
+        .button{
+            direction:ltr;
+            display: flex;
+            width: 150px;
+            align-items: center;
+            justify-content: center;
+            height: 50px;
+            border: none;
+            outline: none;
+            border-radius: 10px;
+            box-shadow: 2px 2px 2px 2px black;
+            color: #f1f1f1;
+            background:linear-gradient(120deg,red,blue);
+            transition: all 120ms ease 80ms;
+        }
+        svg{
+            width: 20px;
+            height: 20px;
+            transition: all 120ms ease 80ms;
+
+        }
+        .child { 
+             width: 150px;
+             background-color: #fff;
+             margin-top: 7px;
+             position: absolute;
+             visibility: hidden;
+             opacity: 0;
+            transition: all 120ms ease 80ms;
+            text-align: center;
+
+        }
+        .child a:not(lastchild){ 
+            text-decoration: none;
+            display: block;
+            align-items: center;
+            margin-bottom: 5px;
+           
+        }
+        .dropdown:hover .child{
+          visibility: visible;
+          opacity: 1;
+          cursor: pointer;
+          transform:translatey(12px)
+        }
+        .dropdown:hover  .button svg{ 
+           transform: rotate(180deg);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+         
+        <button class="button">Drop Down
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" ">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+              </svg> 
+        </button>
+    
+    <div class="child">
+        <a href="">ali</a>
+        <a href="">fatemeh</a>
+        <a href="">mohammad</a>
+        <a href="" class="lastchild">reza</a>
+    </div>
+</div>
+</body>
+</html>

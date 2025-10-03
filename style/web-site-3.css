@@ -1,0 +1,231 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "shabnam";
+    direction: rtl;
+    
+}
+@font-face {
+    font-family:"Shabnam";
+    src: url( "../../font/fonts/Shabnam-FD.woff2") format("woff2"),
+}
+body{
+    font-family: "shabnam";
+}
+.icon{
+    position: absolute;
+    left: 0;
+    margin-left: 20px;
+}
+.nav-child{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    gap: 50px;
+    direction: rtl;
+    background-color:#210934;
+    line-height: 50px;
+    padding: 0px 7px;
+    border-radius: 0 0 ;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0 20px;
+   
+}
+.nav-child a{
+    text-decoration: none;
+    color: #E4F132;
+    position: static;
+    top: 100px;
+
+}
+.nav-child .nav__box3::after{
+    content: ">";
+}
+.nav-child .nav__box8:hover {
+    color: #f00909;
+    transform: rotate(90deg);
+    transition: all 20ms ease 80ms;
+}
+.nav-child .nav__box1:hover{
+    color: #fff;
+    transform: rotatey(-30deg);
+    transition: all 20ms ease 80ms;
+}
+.nav-child .nav__box2:hover {
+    color: #fff;
+    transform: rotatex(30deg);
+    transform: rotatey(30deg);
+    transform: rotatez(30deg);
+    transition: all 20ms ease 80ms;
+}
+.nav-child .nav__box3:hover {
+    color: #fff;
+    transform: rotatex(30deg);
+    transform: rotatey(30deg);
+    transform: rotatez(30deg);
+    transition: all 20ms ease 80ms;
+}
+.nav-child svg{
+    width: 20px;
+    height: 20px;
+    display: flex;
+}
+li>span{
+    display: flex;
+    align-items: center;
+}
+span>p{
+    display: none;
+} 
+.tarikh{
+    display: flex;
+    align-items: center;
+    height: auto;
+    margin-top: 90px;
+    gap: 50px;
+    justify-content: center;
+    margin-right: 0;
+    margin-left: 0;
+}
+.text__tarikh{
+    direction: rtl;
+    text-align: justify;
+    width: auto;
+    margin-right: 50px;
+   
+}
+.text__tarikh>a{
+    color: #183BF0 ;
+    text-decoration: none;
+}
+.text__tarikh>h1{
+    font-size: 24px;
+}
+.text__tarikh>p{
+    margin-top: 8px;
+    font-size: 17px;
+    color: #000;
+}
+.img__tarikh{
+     margin-top: 10px;
+     font-size: 20px;
+}
+.f{
+    display: flex;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+.k{
+    display: flex;
+}
+.imag__1,.imag__2,.imag__3,.imag__4{
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    border:none;
+    box-shadow: -17px 11px 20px 4px #111112;
+}
+
+
+.footer{
+    
+    background-color:#340933;
+    box-shadow: 0px 0px 8px black;
+    color: #183BF0;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    padding-top: 3px;
+    
+    
+     
+    
+}
+.footer__box_1{
+     
+    background-color: #D4DAF7;
+    justify-content: center;
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    height: 80px;
+    border-radius: 100%;
+    text-align: center;
+    line-height: 80px;
+    z-index: -1;
+    color: #183BF0;
+    font-size: 30px;
+    box-shadow: 1px -10px 0px 0px black;
+    margin-bottom: 5px;
+     
+}
+.footer__box_2 a>img{
+    width: 50px;
+    height: 50px;
+    background-color: #f7f4f4;
+}
+.footer__box_2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin:0 auto;
+    line-height: 50px;
+    height: 50px;
+
+}
+.email a>img{
+    border-radius: 90px;
+}
+.web a>img{
+    border-radius: 90px;
+
+}
+.ita a>img{
+    border-radius: 10px;
+}
+.telg a>img{
+    border-radius: 20px;
+}
+.insat a>img{
+    border-radius: 20px;
+}
+.footer__box_2>p{
+    padding-right: 80px;
+
+}
+.footer__box_2{
+    background-color: #D4DAF7;
+    height: 80px;
+    border:1px solid #340933;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom: none;
+    box-shadow: 0px 5px 20px 3px #D4DAF7 ;
+}
+ 
+.footer__box_3{
+    padding-top: 20px;
+    font-size: 30px;
+    margin: 0 20px;
+    line-height: 70px;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+}
+.footer__box_4{
+    padding-top:5px;
+    font-size: 30px;
+    margin: 0 20px;
+    line-height: 70px;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+}

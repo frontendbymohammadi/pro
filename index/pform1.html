@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/pform1.css">
+</head>
+<body>
+    <form action="" method="post" class="information">
+        <fieldset class="fild-form">
+                <div>
+                    <p>
+                        <span class="number">1</span >
+                        <span class="text">Your Basic Info</span>
+                    </p> 
+               </div>
+            <label for="fname" >Name:</label><br>
+            <input type="text" id="fname" class="name"  name="fname" autofocus><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" class="name" name="email"  autocomplete="off"><br>
+            <label for="password ">Password:</label><br>
+            <input type="password" id="password" class="name password"  name="password" autocomplete="off"><br>
+            <label for="">Age:</label><br>
+            <input type="radio" name="AGE" id="under" name="fname">
+            <label for="under">Under13</label><br>
+            <input type="radio" name="AGE" id="over" name="fname">
+            <label for="over">Over13</label><br>
+            <div>
+                <p>
+                    <span class= "number">2</span>
+                    <span class="text"> Your Profile</span>
+                </p>
+            </div>
+            <label for="bio">Bio:</label><br>
+            <textarea name="box" id="bio" rows="3" cols="35" class="name" ></textarea>
+            <label for="">Job Role:</label><br>
+            <datalist id="job" name="box" >
+                <option value="html">html</option>
+                <option value="css">css</option>
+            </datalist>
+            <input type="text" list="job" class="name">
+            <input type="submit" value="save" class="save">
+        </fieldset>
+    </form>
+</body>
+</html>

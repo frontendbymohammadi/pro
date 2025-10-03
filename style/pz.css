@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: shabnam ,vazir-bold;
+}
+body{
+    background-color: #ECEFF1;
+}
+@font-face {
+    font-family:" shabnam";
+    src: local("vazir") url("../../font/fonts/Shabnam-FD.woff2") format("wof22");
+    src: url("../../font/ttf/Vazirmatn-Bold.ttf") format("");
+}
+.nav{
+    background-color: #ECEFF1;
+    margin: 0 auto;
+    height: 80px;
+    display: flex;
+    justify-content:space-between;
+    gap: 50px;
+    width: 65%;
+
+}
+.box-1,
+.box-2{
+    margin-top: 5px; 
+}
+.box-1{
+    margin-top: 20px ;
+    color:#03A9F4 ;
+    font-size: 20px; 
+}
+.box-2{
+    margin: 20px 30px 0;
+    direction: rtl;
+    position: relative;
+    font-weight: bold;
+    font-size: 20px; 
+
+ }
+.double-arrow{
+    width: 50px;
+    height: 30px;
+    position: absolute;
+    right: -40px;
+    top: 0;
+    left: 0;
+}
+.body{
+    width: 900px;
+    display: flex;
+    margin: 0 auto;
+    background-color: #ECEFF1;
+    gap: 10px;
+    justify-content:space-between;
+
+}
+.container-1,
+.container-2,
+.container-3,
+.container-4{
+    background-color:#fff;
+    width: 50%;
+    font-size: 15px;
+    color: #546E7A;
+    height: 290px;
+    box-shadow: 3px 3px 2px #E0E0E0;
+}
+.image-container{
+    height: 80px;
+    display:contents;
+}
+.span-number{
+    direction: rtl;
+}
+.span-1{
+    background-color: #CFD8DC;
+    color:#03A9F4;
+    border-radius:5px;
+    text-align:center;
+    margin:5px;
+    padding:1px;
+}
+.span-2{
+    text-decoration-line:line-through;
+}
+.line-span2{
+    display: flex;
+    direction: rtl;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px 10px 30px ;
+}
+.child-span1{
+    color: black;
+    font-weight: bold;
+    display: inline-block;
+    margin: 5px;
+    margin-top:8px;
+}
+.child-span1>span{
+    color: #546E7A;
+    font-weight: lighter;
+}
+.child-span2{
+    width: 50px;
+    height: 50px;
+    justify-content:space-evenly;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.line-p-1{
+    text-align:right ;
+    font-size: 12px;
+    margin:10px  ;
+    margin-bottom: 15px;
+}
+.line-p-2{
+    text-align:right ;
+    font-size: 12px;
+    margin:10px ;
+    margin-bottom: 15px;
+}
+.line-p-3{
+    text-align:right ;
+    margin: 10px;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+.line-p-4{
+    text-align:right ;
+    margin: 10px;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+ 
+
+ 
